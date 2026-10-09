@@ -6,6 +6,13 @@
 html{
     scroll-behavior: smooth;
 }
+section {
+    scroll-margin-top: 120px;
+}
+
+body {
+    padding-top: 80px;
+}
 
 nav,
 .nav-links{
@@ -15,6 +22,14 @@ nav{
     justify-content: space-around;
     align-items: center;
     height: 17vh;
+}
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgb(173, 173, 164)
 }
 .logo{
     font-size: 20px;
@@ -236,6 +251,7 @@ button:hover{
     display: none;
     cursor: pointer;
     font-size: 2rem;
+    margin-right: 25px;
 }
     #Experience{
         padding:  60px 40px;
@@ -292,19 +308,18 @@ body.dark-mode .contact-item {
     font-size: 1rem;
 }
 
-
 @media(max-width: 480px){
     nav{
         flex-direction: column;
         align-items: center;
         gap: 8px;
         height: auto;
-        padding: 16px;
+        padding: 16px; 
     }
 
     .nav-links{
         font-size: 1rem;
-        gap: 1rem;
+        gap: 1rem; 
     }
 
     #profile{
@@ -399,5 +414,5 @@ body.dark-mode .contact-item {
         align-items: center;
         padding: 0 20px;
     }
-    
+
 } 
