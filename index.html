@@ -3,133 +3,193 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mitchelle_portfolio</title>
-    <link rel="stylesheet" href="style.css"/>
+    <title>Mitchelle Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <nav id="Desktop-nav">
+
+    <!-- Navigation -->
+    <nav id="Desktop-nav"> 
         <button class="dark-mode-btn" onclick="toggleDarkMode()">🌙</button>
+
         <div class="logo">Udoh Mitchelle</div>
-        <div> 
-            <ul class="nav-links">
-                <li><a href="#About" onclick=toggleMenu()>About</a></li>
-                <li><a href="#Experience" onclick=toggleMenu()>Experience</a></li>
-                <li><a href="#Project" onclick=toggleMenu()>Project</a></li>
-                <li><a href="#Contact" onclick=toggleMenu()>Contact</a></li>
-            </ul>
-        </div>
+
+        <ul class="nav-links">
+            <li><a href="#About" onclick="toggleMenu()">About</a></li>
+            <li><a href="#Experience" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="#Project" onclick="toggleMenu()">Project</a></li>
+            <li><a href="#Contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+
         <div class="ham-burger" onclick="toggleMenu()">☰</div>
     </nav>
+
+    <!-- Profile -->
     <section id="profile">
         <div class="profile-pic">
-            <img src="img/file_00000000e7ac71f4bf6abb3b4b73fc29.png" alt=" Mitchelle profile picture">
+            <img src="img/file_00000000e7ac71f4bf6abb3b4b73fc29.png"
+                 alt="Mitchelle profile picture">
         </div>
+
         <div class="section_text">
-            <p class="section_text_p1">Hello, i'm</p>
+            <p class="section_text_p1">Hello, I'm</p>
             <h1 class="title">Udoh Mitchelle</h1>
             <p class="section_text_p2">Frontend Developer</p>
         </div>
     </section>
+
+    <!-- Experience -->
     <section id="Experience">
         <h4 class="section-label">MY EXPERIENCE</h4>
-    <h2 class="section-title">What I've Built</h2>
-    <ul>
-        <li>Built and deployed personal portfolio — HTML, CSS, JavaScript</li>
-        <li>Completed 14 JavaScript fundamentals exercises covering arrays, DOM manipulation, functions and more</li>
-        <li>Built The Dispatch — responsive editorial blog layout</li>
-        <li>Built interactive web features including hamburger menu and real-time character counter</li>
-    </ul>
+        <h2 class="section-title">What I've Built</h2>
+
+        <ul>
+            <li>Built and deployed personal portfolio — HTML, CSS, JavaScript</li>
+            <li>Completed 14 JavaScript fundamentals exercises covering arrays, DOM manipulation, functions and more</li>
+            <li>Built interactive web features including hamburger menu and real-time character counter</li>
+        </ul>
     </section>
+
+    <!-- About -->
     <section id="About">
         <div id="personal-info">
-        <h4 class="about">ABOUT ME</h4>
-        <h2 class="name">Udoh Mitchelle</h2>
+            <h4 class="about">ABOUT ME</h4>
+            <h2 class="name">Udoh Mitchelle</h2>
         </div>
+
         <article>
-            <p class="write-up">I'm a Nigerian frontend developer.
-                developing high quality web application, and solving real world frontend problems,
-                with the use of HTML • CSS • JAVASCRIPT • REACT. 
+            <p class="write-up">
+                I'm a Nigerian frontend developer.
+                Developing high quality web applications and solving real-world frontend problems
+                with HTML, CSS, JavaScript, React and Tailwind.
             </p>
-            <div>
-                <h3 class="stack">MY SKILLS</h3>
-            </div>
+
+            <h3 class="stack">MY SKILLS</h3>
+
             <div class="icon-container">
-                <img src="img/html-icon.png" alt="Icon 1" class="icon-html">
-                <img src="img/CSS3_icon-icons.com_67069.png" alt="Icon 2" class="icon-css">
-                <img src="img/javascript_icon_130900.png" alt="icon 3" class="icon-javacript">
-                <img src="img/react_icon_130845.png" alt="icon 4" class="icon-react">
+                <img src="img/html-icon.png" alt="HTML">
+                <img src="img/CSS3_icon-icons.com_67069.png" alt="CSS">
+                <img src="img/javascript_icon_130900.png" alt="JavaScript">
+                <img src="img/react_icon_130845.png" alt="React">
             </div>
         </article>
     </section>
+
+    <!-- Projects -->
     <section id="Project" class="project">
         <p class="section-label">Browse My Recent</p>
-        <h2 class="section-title">Project</h2>
+        <h2 class="section-title">Projects</h2>
 
-        <div class="project-grid">
+        <div class="project-grid"> 
+            
+            <div class="project-card">
+                <div class="project-image" style="background: #171717;">
+                    Job-Board Project
+                </div>
+
+                <h3 class="project-name">Project One</h3>
+
+                <div class="project-link">
+                    <a href="https://github.com/Mitchelledev/Job-Board" class="btn">Github</a>
+                    <a href="https://job-board-mitchelledev.netlify.app" class="btn">Live Demo</a>
+                </div>
+            </div>
 
             <div class="project-card">
-                <div class="project-image" style="background: blue;">project image</div>
-                <h3 class="project-name">project one</h3>
+                <div class="project-image" style="background: grey;">
+                    Project title
+                </div>
+
+                <h3 class="project-name">Project Two</h3>
+
                 <div class="project-link">
                     <a href="#" class="btn">Github</a>
-                    <a href="#" class="btn">live demo</a>
+                    <a href="#" class="btn">Live Demo</a>
                 </div>
             </div>
-             
-             <div class="project-card">
-                <div class="project-image" style="background: grey;">project image</div>
-                <h3 class="project-name">project two</h3>
+
+            <div class="project-card">
+                <div class="project-image" style="background: #171717;">
+                    Project tilte 
+                </div>
+
+                <h3 class="project-name">Project Three</h3>
+
                 <div class="project-link">
                     <a href="#" class="btn">Github</a>
-                    <a href="#" class="btn">live demo</a>
+                    <a href="#" class="btn">Live Demo</a>
                 </div>
             </div>
-            
-             <div class="project-card">
-                <div class="project-image" style="background: green;">project image</div>
-                <h3 class="project-name">project three</h3>
-                <div class="project-link">
-                    <a href="#" class="btn">Github</a>
-                    <a href="#" class="btn">live demo</a>
-                </div>
-            </div>
+
         </div>
     </section>
+
+    <!-- Get in touch -->
     <section>
         <div class="Contact-btn">
             <h5>GET IN TOUCH</h5>
-             <h3>OPEN TO WORK</h3>
-             <article>
-                <P class="text">I'm currently open to frontend roles to work in your firm,
-                    whether you have a question or just want to get in touch with me,
-                    my inbox is always open.
-                </P>
-             </article>
-        </div>
-    </section>
-    <section class="contact-section" id="Contact">
-        <div class="contact-bar">
-            <a href="mailto:udohmichelle@gmail.com" class="contact-item">
-                <span class="icon">📧</span>
-                <span>udohmichellegmail.com</span>
-               </a>
+            <h3>OPEN TO WORK</h3>
 
-                <a href="http://linkedin.com" class="contact-item">
-                 <span class="icon">📧</span>
-                 <span>linkedin</span>
-            </a>
+            <p class="text">
+                I'm currently open to frontend roles to work in your firm.
+                Whether you have a question or just want to get in touch with me,
+                my inbox is always open.
+            </p>
         </div>
     </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="Contact">
+
+        <div class="contact-list">
+
+            <a class="contact-card"
+               href="https://mail.google.com/mail/?view=cm&amp;to=udohmichelle@gmail.com"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <span class="contact-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <path d="m3 7 9 6 9-6"/>
+                    </svg>
+                </span>
+
+                <h3 class="contact-title">Email</h3>
+                <p class="contact-value">udohmichelle@gmail.com</p>
+            </a>
+
+            <button class="copy-btn" type="button"
+                    data-email="udohmichelle@gmail.com">
+                Copy email
+            </button>
+
+            <a class="contact-card" href="https://www.linkedin.com/in/">
+
+                <span class="contact-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24"
+                         fill="currentColor">
+                        <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/>
+                    </svg>
+                </span>
+
+                <h3 class="contact-title">LinkedIn</h3>
+                <p class="contact-value">Udoh Mitchelle</p>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer class="end-page">
-        <p> &copy; 2026 Mitchelle. All rights reserved.</p>
+        <p>&copy; 2026 Mitchelle. All rights reserved.</p>
     </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
-
-
-
-
-
-
-

@@ -13,3 +13,14 @@ document.addEventListener('click', function(e){
         nav.classList.remove('open'); 
     }
 });
+
+document.querySelector(".copy-btn").addEventListener("click", async (e) => {
+  const btn = e.currentTarget;
+  try {
+    await navigator.clipboard.writeText(btn.dataset.email);
+    btn.textContent = "Copied!";
+  } catch {
+    btn.textContent = "Copy failed";
+  }
+  setTimeout(() => (btn.textContent = "Copy email"), 2000); 
+});
